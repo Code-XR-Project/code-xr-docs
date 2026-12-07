@@ -33,6 +33,8 @@ export const site = {
     // is the CodeXR repository, this one is the person.
     authorGithub: 'https://github.com/aMonteSl',
     authorLinkedin: 'https://www.linkedin.com/in/adrianmonteslinares/',
+    authorOrcid: 'https://orcid.org/0009-0003-7538-0490',
+    authorScholar: 'https://scholar.google.com/citations?user=_usWbwIAAAAJ',
     authorEmail: 'mailto:adrian.adyra@gmail.com',
     support: 'https://buymeacoffee.com/adrianadyrx',
     // The only INTERNAL entry here, and FloatingActions tells them apart by the

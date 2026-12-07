@@ -2,7 +2,9 @@ import { Code2, Globe, GraduationCap, Mail, MapPin, Sparkles } from 'lucide-reac
 import Button from '@/components/ui/Button';
 import Container from '@/components/ui/Container';
 import GithubIcon from '@/components/ui/GithubIcon';
+import GoogleScholarIcon from '@/components/ui/GoogleScholarIcon';
 import LinkedinIcon from '@/components/ui/LinkedinIcon';
+import OrcidIcon from '@/components/ui/OrcidIcon';
 import { author } from '@/content/authorContent';
 import { site } from '@/content/siteContent';
 import { getProfileImage, getProfileSrcSet } from '@/lib/assets';
@@ -15,6 +17,8 @@ const ICONS = {
   sparkle: Sparkles,
   github: GithubIcon,
   linkedin: LinkedinIcon,
+  orcid: OrcidIcon,
+  scholar: GoogleScholarIcon,
   globe: Globe,
   mail: Mail,
 };

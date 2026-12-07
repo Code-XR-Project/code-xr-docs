@@ -27,6 +27,8 @@ export const author = {
   actions: [
     { id: 'github', label: 'GitHub', icon: 'github', linkKey: 'authorGithub' },
     { id: 'linkedin', label: 'LinkedIn', icon: 'linkedin', linkKey: 'authorLinkedin' },
+    { id: 'orcid', label: 'ORCID', icon: 'orcid', linkKey: 'authorOrcid' },
+    { id: 'scholar', label: 'Google Scholar', icon: 'scholar', linkKey: 'authorScholar' },
     { id: 'portfolio', label: 'Portfolio', icon: 'globe', linkKey: 'author' },
     { id: 'contact', label: 'Contact', icon: 'mail', linkKey: 'authorEmail', primary: true },
   ],
