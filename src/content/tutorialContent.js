@@ -60,7 +60,7 @@ export const TUTORIAL_VIDEO = {
 
 export const tutorial = {
   // ---------------------------------------------------------------- The page
-  seoTitle: 'Getting started with Code-XR | Tutorial',
+  seoTitle: 'Code-XR tutorial: get started with the VS Code extension',
   seoDescription:
     'A complete walkthrough of the Code-XR extension for VS Code: configure the servers, set your analysis defaults, run your first analysis, and find your way around the four analyses inside the XR room.',
 

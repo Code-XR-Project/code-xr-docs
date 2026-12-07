@@ -116,7 +116,7 @@ export const analysisPages = {
   // section — those stay, and this is the way in for a reader who wants to
   // choose rather than scroll.
   index: {
-    seoTitle: 'The four analyses | Code-XR',
+    seoTitle: 'Four ways to see your code in 3D in VS Code | Code-XR',
     seoDescription:
       'Code-XR serves four analyses from one table in VS Code: the classic analysis, the dependency graph, historical comparison between two Git points, and project evolution as a film.',
     eyebrow: 'Analyses',
@@ -143,7 +143,7 @@ export const analysisPages = {
       // "Classic analysis: change the chart without re-running it" is a
       // breadcrumb Google truncates.
       breadcrumb: 'Classic analysis',
-      seoTitle: 'Classic analysis | Code-XR',
+      seoTitle: '3D code city in VS Code: classic analysis | Code-XR',
       seoDescription:
         'Walk your codebase as a 3D city inside VS Code: one mark per file across eight chart types, sized and coloured by the metrics you choose, updating as you save.',
       // One line for the index card. Deliberately its own copy rather than a
@@ -272,7 +272,7 @@ export const analysisPages = {
       slug: 'dependency-graph',
       name: 'the dependency graph',
       breadcrumb: 'Dependency graph',
-      seoTitle: 'Dependency graph in 3D | Code-XR',
+      seoTitle: '3D dependency graph for VS Code projects | Code-XR',
       seoDescription:
         'See what depends on what as a navigable 3D graph in VS Code: three layouts, seven relation kinds, fan-in and fan-out, cycles and instability, read from your source without running it and kept up to date as you save.',
       summary: 'What depends on what, and what a change will touch before you make it.',
@@ -406,7 +406,7 @@ export const analysisPages = {
       slug: 'historical-comparison',
       name: 'historical comparison',
       breadcrumb: 'Historical comparison',
-      seoTitle: 'Compare two points of your Git history | Code-XR',
+      seoTitle: 'Compare two Git revisions in 3D in VS Code | Code-XR',
       seoDescription:
         'Put two revisions of your project on one dual table in VS Code, with the same chart, the same mapping and the same scale, so a height difference is a real difference. Never runs checkout or fetch.',
       summary: 'What changed between two points of your Git history, side by side.',
@@ -496,7 +496,7 @@ export const analysisPages = {
       slug: 'project-evolution',
       name: 'project evolution',
       breadcrumb: 'Project Evolution',
-      seoTitle: 'Replay your Git history in 3D | Code-XR',
+      seoTitle: 'Visualize your Git history in 3D in VS Code | Code-XR',
       seoDescription:
         'Project Evolution plays your repository as a film: the chart walks the history commit by commit, every frame a full analysis stamped with its commit and date.',
       summary: 'Your whole Git history as a film, commit by commit.',
