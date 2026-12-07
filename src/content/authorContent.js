@@ -14,14 +14,14 @@ export const author = {
   portraitAlt: 'Portrait of Adrián Montes Linares, the creator of Code-XR',
 
   chips: [
-    { id: 'education', icon: 'graduation', label: 'Telecommunications Engineering student' },
-    { id: 'xr', icon: 'code', label: 'First XR experience' },
+    { id: 'education', icon: 'graduation', label: 'Telematics Engineer' },
+    { id: 'research', icon: 'code', label: 'Research Technician at URJC' },
     { id: 'location', icon: 'pin', label: 'Spain' },
   ],
 
   paragraphs: [
-    'Telecommunications Engineering student with great motivation to learn and apply that knowledge in real environments. Code-XR is my Final Degree Project, my first experience with XR technologies, and a demonstration of how ordinary code development can be improved with immersive 3D visualization.',
-    'I have a problem-solving, analytical profile and a talent for finding creative solutions. I care about quality, I am meticulous with detail, and I am used to delivering finished work, alone and in a team. This project bridges my telecommunications background and current XR technology in an extension that changes how developers look at their own code.',
+    'Telematics Engineer from Universidad Rey Juan Carlos, where I now work as a Research Technician in the Dependentium project (PID2022-139551NB-I00), building tools to analyse dependencies in software projects and repositories. In parallel, I am studying the MSc in Telecommunication Engineering at Universidad Politécnica de Madrid, specialising in Machine Learning and Big Data.',
+    'Code-XR started as my Final Degree Project and my first experience with XR technologies. Its research artifact received the Distinguished Artifact Award at IEEE VISSOFT 2025, and I keep developing it as an independent open-source project: since the defence it has gained the dependency graph, the Git history comparison and the project evolution analyses.',
   ],
 
   actions: [
@@ -38,19 +38,19 @@ export const author = {
       id: 'education',
       icon: 'graduation',
       title: 'Education',
-      body: 'Telecommunications Engineering student, focused on communications and emerging technologies.',
+      body: 'Telematics Engineering at URJC, and an MSc in Telecommunication Engineering at UPM focused on Machine Learning and Big Data.',
     },
     {
-      id: 'tfg',
+      id: 'research',
       icon: 'code',
-      title: 'Final Degree Project',
-      body: 'Code-XR as the project itself, exploring XR technologies for software visualization.',
+      title: 'Research',
+      body: 'Research Technician at URJC in the Dependentium project, analysing dependencies in software projects and repositories.',
     },
     {
-      id: 'approach',
+      id: 'award',
       icon: 'sparkle',
-      title: 'Approach',
-      body: 'Creative problem-solving, attention to detail, and a commitment to shipping work that is finished.',
+      title: 'Recognition',
+      body: 'Distinguished Artifact Award at IEEE VISSOFT 2025, co-located with ICSME 2025, for the Code-XR artifact.',
     },
   ],
 };
