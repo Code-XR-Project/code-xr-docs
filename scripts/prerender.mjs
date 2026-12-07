@@ -118,9 +118,7 @@ const run = async () => {
 
     // The research video in the home's "What's next" section. The home is the
     // only URL that embeds it, so the home is the one that claims it — the same
-    // one-video-one-URL rule that keeps the tutorial's off this page. Its
-    // duration and uploadDate are null in futureContent.js and compact() drops
-    // them; see the note there before filling them in.
+    // one-video-one-URL rule that keeps the tutorial's off this page.
     const futureVideoLd = videoLd({
       id: FUTURE_VIDEO.id,
       title: FUTURE_VIDEO.title,

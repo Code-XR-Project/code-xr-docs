@@ -18,13 +18,13 @@
 //                    of truth for every video. Note it disagrees with SHOTLIST.md
 //                    by one second on the historical comparison (1:18 vs 1:19);
 //                    VIDEOS.md wins.
-//   videoUploadDate  NOT KNOWN YET, hence null. Google requires it for the video
-//                    rich result, and it is a claim it can check against
-//                    YouTube — so it is left null rather than guessed. The
-//                    prerender omits falsy fields, so the markup stays valid and
-//                    simply does not qualify until these are real dates from
-//                    YouTube Studio (YYYY-MM-DD). Same for TUTORIAL_VIDEO in
-//                    tutorialContent.js.
+//   videoUploadDate  ISO 8601 with offset, copied verbatim from each watch
+//                    page's itemprop="uploadDate" (= publishDate). Google
+//                    requires it for the video rich result and checks it
+//                    against YouTube, so it is only ever the real value, never
+//                    a guess: a new video gets null until its date is read off
+//                    YouTube (the prerender drops falsy fields). Same for
+//                    TUTORIAL_VIDEO and FUTURE_VIDEO.
 export const whatsNew = {
   // Second block of #whats-new since 1.2.1: LatestRelease sits above it.
   eyebrow: 'Previous release',
@@ -92,7 +92,7 @@ export const whatsNew = {
       videoId: '76p1ibPaf3I',
       videoTitle: 'Classic analysis in XR',
       videoDuration: 'PT1M16S',
-      videoUploadDate: null,
+      videoUploadDate: '2026-07-27T10:26:46-07:00',
       images: [
         { file: 'analysis/xr/normal/normal.png', alt: 'The code city on the cyan table, with the in-room guide and the Field Mapping panel around it' },
         { file: 'controllers/xr/normal/codexr_field_mapping.png', alt: 'The Field Mapping panel: chart picker on top, then area, height and colour, each with the full metric list' },
@@ -113,7 +113,7 @@ export const whatsNew = {
       videoId: '42hIQTUD0-g',
       videoTitle: 'Dependency graph in XR',
       videoDuration: 'PT1M48S',
-      videoUploadDate: null,
+      videoUploadDate: '2026-07-27T10:31:42-07:00',
       images: [
         { file: 'analysis/xr/dependency/dependency_force-3d.png', alt: 'The dependency graph in the force-3d layout' },
         { file: 'analysis/xr/dependency/dependency_hierarchical.png', alt: 'The dependency graph in the hierarchical layout' },
@@ -136,7 +136,7 @@ export const whatsNew = {
       videoId: 'b37qDCQeZg0',
       videoTitle: 'Historical comparison in XR',
       videoDuration: 'PT1M18S',
-      videoUploadDate: null,
+      videoUploadDate: '2026-07-27T10:30:24-07:00',
       images: [
         { file: 'analysis/xr/historical/historical_comparison.png', alt: 'The dual table: two revisions of the same project side by side on one shared scale' },
         { file: 'analysis/xr/historical/historical_comparison_example.png', alt: 'A historical comparison on a real repository, each side labelled with its revision' },
@@ -157,7 +157,7 @@ export const whatsNew = {
       videoId: 'QDN8tcKx60w',
       videoTitle: 'Project Evolution in XR',
       videoDuration: 'PT3M2S',
-      videoUploadDate: null,
+      videoUploadDate: '2026-07-29T09:06:37-07:00',
       images: [
         { file: 'analysis/xr/project_evolution/project_evolution.png', alt: 'A frame of the evolution movie on the amber table' },
         { file: 'analysis/xr/project_evolution/project_evolution_example_1.png', alt: 'An evolution frame stamped with the commit hash and date it belongs to' },

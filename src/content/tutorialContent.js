@@ -48,13 +48,11 @@ export const TUTORIAL_VIDEO = {
   // ISO 8601, for the VideoObject the prerender injects. 12:24, from the
   // extension repo's media/v1.2.0/videos/VIDEOS.md.
   duration: 'PT12M24S',
-  // NOT KNOWN, and deliberately null rather than guessed. It briefly held
-  // '2026-07-30', which was an assumption, not a fact: `uploadDate` is a claim
-  // Google can check against YouTube, so a wrong one is worse than none.
-  // The prerender omits any falsy field, so the VideoObject stays valid without
-  // it — it just does not qualify for the video rich result until this is a real
-  // date. Fill it in from YouTube Studio (YYYY-MM-DD) and that is the whole fix.
-  uploadDate: null,
+  // ISO 8601 with offset, copied verbatim from the watch page's own
+  // itemprop="uploadDate" (= publishDate). It once held a guessed
+  // '2026-07-30': Google checks this against YouTube, so only the real value
+  // goes here. A re-upload changes it.
+  uploadDate: '2026-07-29T13:25:32-07:00',
   posterFile: 'hero.png',
   posterAlt:
     'The Code-XR room: the pedestal table with an analysis on it, two avatars, the guide screen and a shared virtual screen',

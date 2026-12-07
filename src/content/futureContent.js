@@ -28,10 +28,10 @@ export const FUTURE_VIDEO = {
   // YouTube player itself: the upload is the English cut (the Spanish one runs
   // 5:16), so a re-upload of the other cut changes this.
   duration: 'PT5M13S',
-  // NOT KNOWN, deliberately null, same rule as the other five videos: it is a
-  // claim Google can check against YouTube, so it is left out rather than
-  // guessed. The prerender drops falsy fields. Fill it in from YouTube Studio.
-  uploadDate: null,
+  // ISO 8601 with offset, copied verbatim from the watch page's own
+  // itemprop="uploadDate" (= publishDate). Google checks it against YouTube, so
+  // it is the real value, never a guess; a re-upload changes it.
+  uploadDate: '2026-11-17T00:16:40-08:00',
   // A frame of the video itself (3:52, the change-prediction scene), so the
   // still matches what plays. Master in assets-src/releases/tfm-prototype/,
   // a directory named after the work rather than after a version.
